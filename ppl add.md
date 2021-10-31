@@ -1,8 +1,14 @@
----
-name: add
-summary: Add a new contact
-synopsis: ppl add <contact> <name>
----
+## Summary
+
+Add a new contact
+
+## Synopsis
+
+```
+ppl add <contact> <name>
+```
+
+## Description
 
 This command adds a new contact to the address book. The first parameter,
 `<contact>`, is an alphanumeric string used to uniquely identify the contact
@@ -24,5 +30,6 @@ with the remainder of the string being treated as their family name.
 
 ## Examples
 
-    ppl add jdoe "John Doe"
-
+```
+ppl add jdoe "John Doe"
+```
