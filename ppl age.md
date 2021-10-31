@@ -1,13 +1,12 @@
----
-name: age
-summary: List or show contacts' ages
-synopsis: ppl age [<contact>]
-see_also:
-  - text: ppl bday
-    href: /commands/bday
-  - text: color output
-    href: /settings/color-age
----
+## Summary
+
+List or show contacts' ages
+
+## Synopsis
+
+```
+ppl age [<contact>]
+```
 
 This command calculates contacts' current ages in years based on their date of
 birth. The purpose of this command is to provide easy access to an often-needed
@@ -19,10 +18,16 @@ ages. If a `<contact>` is specified, only the age of that contact will be shown.
 
 ## Examples
 
-    $ ppl bday jdoe 1980-01-01
-    $ ppl age jdoe
-    33
-    $ ppl age
-    fred: 25
-    jdoe: 33
+```
+$ ppl bday jdoe 1980-01-01
+$ ppl age jdoe
+33
+$ ppl age
+fred: 25
+jdoe: 33
+```
 
+## See Also
+
+1. [ppl bday](ppl-bday)
+2. [color output](color-age)
