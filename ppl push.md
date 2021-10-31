@@ -1,15 +1,14 @@
----
-name: push
-summary: Execute `git push` in the address book directory
-synopsis: ppl push <remote> <branch>
-see_also:
-  - text: git pull
-    href: http://git-scm.com/docs/git-pull
-  - text: ppl pull
-    href: /commands/pull
-  - text: ppl remote
-    href: /commands/remote
----
+## Summary
+
+Execute `git push` in the address book directory
+
+## Synopsis
+
+```
+ppl push <remote> <branch>
+```
+
+## Description
 
 This command is an alias of `git push`. It is intended to make it more
 convenient to use git to synchronise your address book. See the documentation
@@ -21,6 +20,13 @@ not work.
 
 ## Examples
 
-    $ ppl push origin main
-    Everything up-to-date.
+```
+$ ppl push origin main
+Everything up-to-date.
+```
 
+## See Also
+
+1. [git push](http://git-scm.com/docs/git-push)
+2. [ppl pull](ppl-pull)
+3. [ppl remote](ppl-remote)

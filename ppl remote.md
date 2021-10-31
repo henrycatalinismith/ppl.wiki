@@ -1,18 +1,16 @@
----
-name: remote
-summary: Execute `git remote` in the address book directory
-synopsis: |
-    ppl remote [-v | --verbose]
-    ppl remote rename <old> <new>
-    ppl remote rm <name>
-see_also:
-  - text: git pull
-    href: http://git-scm.com/docs/git-pull
-  - text: ppl pull
-    href: /commands/pull
-  - text: ppl push
-    href: /commands/push
----
+## Summary
+
+Execute `git remote` in the address book directory
+
+## Synopsis
+
+```
+ppl remote [-v | --verbose]
+ppl remote rename <old> <new>
+ppl remote rm <name>
+```
+
+## Description
 
 This command is an alias of `git remote`. It is intended to make it more
 convenient to use git to synchronise your address book. See the documentation
@@ -24,8 +22,14 @@ command will not work.
 
 ## Examples
 
-    $ ppl remote
-    origin
-    github
-    $ ppl remote rm github
+```
+$ ppl remote
+origin
+github
+$ ppl remote rm github
+```  
 
+## See Also
+
+1. [ppl pull](ppl-pull)
+2. [ppl remote](ppl-remote)

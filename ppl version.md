@@ -1,8 +1,12 @@
----
-name: version
-summary: Display ppl's version number
-synopsis: ppl version
----
+## Summary
+
+Display ppl's version number
+
+## Synopsis
+
+```
+ppl version
+```
 
 This command simply displays the current version of ppl installed on the system.
 
@@ -11,6 +15,7 @@ ought to do the job just fine in its absence anyway.
 
 ## Examples
 
-    $ ppl version
-    ppl version 1.9.0
-
+```
+$ ppl version
+ppl version 1.9.0
+```

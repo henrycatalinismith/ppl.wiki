@@ -1,8 +1,14 @@
----
-name: shell
-summary: Interactive mode
-synopsis: ppl shell
----
+## Summary
+
+Interactive mode
+
+## Synopsis
+
+```
+ppl shell
+```
+
+## Description
 
 Opens ppl in interactive mode, allowing users to skip typing "ppl" at the start
 of every single command. This is intended to be useful in the case of longer
@@ -18,11 +24,12 @@ Ctrl+D usually).
 
 ## Examples
 
-    $ ppl shell
-    ppl 1.5.2 (type "exit" to leave)
-    ppl> ls
-    jdoe: John Doe <jdoe@example.org>
-    kdoe: Kent Doe <kdoe@example.org>
-    ppl> exit
-    $
-
+```
+$ ppl shell
+ppl 1.5.2 (type "exit" to leave)
+ppl> ls
+jdoe: John Doe <jdoe@example.org>
+kdoe: Kent Doe <kdoe@example.org>
+ppl> exit
+$
+```

@@ -1,15 +1,17 @@
----
-name: url
-summary: List, show or change URLs
-synopsis: |
-  ppl url
-  ppl url <contact>
-  ppl url <contact> <url>
-  ppl url <contact> (-d | --delete) <url>
-see_also:
-  - text: color output
-    href: /settings/color-url
----
+## Summary
+
+List, show or change URLs
+
+## Synopsis
+
+```
+ppl url
+ppl url <contact>
+ppl url <contact> <url>
+ppl url <contact> (-d | --delete) <url>
+```
+
+## Description
 
 With no arguments, the URLs of each contact in the address book are listed.
 
@@ -23,11 +25,12 @@ deleted from the specified `<contact>`.
 
 ## Examples
 
-    $ ppl url jdoe http://facebook.com/jdoe
-    $ ppl url adam http://adamswebsite.com
-    $ ppl url jdoe
-    http://facebook.com/jdoe
-    $ ppl url
-    adam:  http://adamswebsite.com
-    jdoe:  http://facebook.com/jdoe
-
+```
+$ ppl url jdoe http://facebook.com/jdoe
+$ ppl url adam http://adamswebsite.com
+$ ppl url jdoe
+http://facebook.com/jdoe
+$ ppl url
+adam:  http://adamswebsite.com
+jdoe:  http://facebook.com/jdoe
+```

@@ -1,11 +1,16 @@
----
-name: scrape
-summary: Scrape contact details from an email in `stdin`
-synopsis: |
-  ppl scrape [<options>]
-      -q, --quiet        Add contacts to the address book without prompting
-      -s, --sender       Scrape the sender's contact details
----
+## Summary
+
+Scrape contact details from an email in `stdin`
+
+## Synopsis
+
+```
+ppl scrape [<options>]
+    -q, --quiet        Add contacts to the address book without prompting
+    -s, --sender       Scrape the sender's contact details
+```
+
+## Description
 
 Reads an email message from stdin and scrapes contact information from it into
 the address book. By default nothing will be scraped; the command must be told
@@ -24,5 +29,7 @@ abook.
 
 ## Examples
 
-    ppl scrape --sender --quiet < ~/Mail/cur/1234.example.org
+```
+ppl scrape --sender --quiet < ~/Mail/cur/1234.example.org
+```
 

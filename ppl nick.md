@@ -1,15 +1,17 @@
----
-name: nick
-summary: List, show or change nicknames
-synopsis: |
-  ppl nick (--no-color)
-  ppl nick <contact>
-  ppl nick <contact> <nickname>
-  ppl nick <contact> (-d | --delete) <nickname>
-see_also:
-  - text: color output
-    href: /settings/color-nick
----
+## Summary
+
+List, show or change nicknames
+
+## Synopsis
+
+```
+ppl nick (--no-color)
+ppl nick <contact>
+ppl nick <contact> <nickname>
+ppl nick <contact> (-d | --delete) <nickname>
+```
+
+## Description
 
 With no arguments, the nicknames of each contact in the address book are listed.
 
@@ -23,11 +25,16 @@ without any ANSI color escape codes, regardless of any configuration settings.
 
 ## Examples
 
-    $ ppl nick jdoe Johnny
-    $ ppl nick fred Freddy
-    $ ppl nick jdoe
-    Johnny
-    $ ppl nick
-    fred:  Freddy
-    jdoe:  Johnny
+```
+$ ppl nick jdoe Johnny
+$ ppl nick fred Freddy
+$ ppl nick jdoe
+Johnny
+$ ppl nick
+fred:  Freddy
+jdoe:  Johnny
+```
 
+## See Also
+
+1. [color output](color-nick)

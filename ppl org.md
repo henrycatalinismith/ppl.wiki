@@ -1,15 +1,17 @@
----
-name: org
-summary: List, show or change organizations
-synopsis: |
-  ppl org
-  ppl org <contact>
-  ppl org <contact> <organization>
-  ppl org <contact> (-d | --delete) <organization>
-see_also:
-  - text: color output
-    href: /settings/color-org
----
+## Summary
+
+List, show or change organizations
+
+## Synopsis
+
+```
+ppl org
+ppl org <contact>
+ppl org <contact> <organization>
+ppl org <contact> (-d | --delete) <organization>
+```
+
+## Description
 
 With no arguments, the organizations of each contact in the address book are
 listed.
@@ -24,11 +26,16 @@ deleted from the specified `<contact>`.
 
 ## Examples
 
-    $ ppl org jdoe "Free Software Foundation"
-    $ ppl org adam "Microsoft Corporation"
-    $ ppl org jdoe
-    Free Software Foundation
-    $ ppl org
-    adam:  Microsoft Corporation
-    jdoe:  Free Software Foundation
+```
+$ ppl org jdoe "Free Software Foundation"
+$ ppl org adam "Microsoft Corporation"
+$ ppl org jdoe
+Free Software Foundation
+$ ppl org
+adam:  Microsoft Corporation
+jdoe:  Free Software Foundation
+```
 
+## See Also
+
+1. [color output](color org)
