@@ -1,10 +1,15 @@
----
-name: mutt
-summary: Integration with mutt's query_command
-synopsis: |
-  ppl mutt [<options>] <query>
-      -i, --ignore-case     Turn off case sensitivity
----
+## summary
+
+Integration with mutt's query_command
+
+## Synopsis
+
+```
+ppl mutt [<options>] <query>
+    -i, --ignore-case     Turn off case sensitivity
+```
+
+## Description
 
 Searches the names and email addresses in the address book for the given
 `<query>` string and returns a list of results formatted for compatibility with
@@ -21,5 +26,3 @@ differences between the query given and the contacts' names and email addresses.
 Put the following in your `~/.muttrc`:
 
     set query_command = "ppl mutt '%s'"
-
-

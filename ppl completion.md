@@ -1,13 +1,14 @@
----
-name: completion
-summary: Output a completion function for shell integration
-synopsis: ppl completion <shell>
-see_also:
-  - text: Bash Integration Guide
-    href: /integrations/bash
-  - text: ZSH Integration Guide
-    href: /integrations/zsh
----
+## Summary
+
+Output a completion function for shell integration
+
+## Synopsis
+
+```
+ppl completion <shell>
+```
+
+## Description
 
 Output a shell autocomplete function to enable automatic completion of commands
 
@@ -18,10 +19,16 @@ The following shells are supported:
 
 ## Examples
 
-    $ ppl completion bash
-    _ppl()
-    {
-      ....
-    }
-    complete -F _ppl ppl
+```
+$ ppl completion bash
+_ppl()
+{
+  ....
+}
+complete -F _ppl ppl
+```
 
+## See Also
+
+1. [bash integration guide](bash-integration)
+2. [zsh integration guide](zsh-integration)

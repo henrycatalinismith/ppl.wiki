@@ -1,8 +1,14 @@
----
-name: init
-summary: Create an empty address book
-synopsis: ppl init [<directory>]
----
+## Summary
+
+Create an empty address book
+
+## Synopsis
+
+```
+ppl init [<directory>]
+```
+
+## Description
 
 This command creates an empty ppl repository. It creates the specified directory
 if it doesn't already exist, and initializes a git repository there.
@@ -12,6 +18,6 @@ applied to the current working directory.
 
 ## Examples
 
-    ppl init ~/contacts
-
-
+```
+ppl init ~/contacts
+```

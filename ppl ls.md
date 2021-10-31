@@ -1,14 +1,14 @@
----
-name: ls
-summary: List all contacts
-synopsis: |
-  ppl ls [<options>]
-      --format <format>  specify a custom output format
-      --pretty <preset>  specify a preset output format
-see_also:
-  - text: color output
-    href: /settings/color-ls
----
+## Summary
+
+List all contacts
+
+## Synopsis
+
+```
+ppl ls [<options>]
+    --format <format>  specify a custom output format
+    --pretty <preset>  specify a preset output format
+```
 
 ## Formatting Options
 
@@ -36,8 +36,12 @@ allow the format to be used by running `ppl ls --pretty age_info`.
 
 ## Examples
 
-    $ ppl ls
-    jdoe: John Doe <jdoe@example.org>
-    kdoe: Kent Doe <kdoe@example.org>
+```
+$ ppl ls
+jdoe: John Doe <jdoe@example.org>
+kdoe: Kent Doe <kdoe@example.org>
+```
 
+## See Also
 
+1. [color output](color-ls)

@@ -1,17 +1,19 @@
----
-name: email
-summary: List, show or change email addresses
-synopsis: |
-  ppl email
-  ppl email <contact>
-  ppl email <contact> <email-address>
-      -d, --delete           delete email address
-      -p, --preferred        mark as preferred
-      -P, --not-preferred    mark as not preferred
-      --format <format>  specify a custom output format
-see_also:
-  - text: color output
-    href: /settings/color-email
+## Summary
+
+List, show or change email addresses
+
+## Synopsis
+
+```
+ppl email
+ppl email <contact>
+ppl email <contact> <email-address>
+    -d, --delete           delete email address
+    -p, --preferred        mark as preferred
+    -P, --not-preferred    mark as not preferred
+    --format <format>  specify a custom output format
+```
+
 ---
 
 With no arguments, the email addresses of each contact in the address book are
@@ -51,3 +53,6 @@ email` in several ways. This customizability is similar in usage to a typical
     adam:  adam@example.com
     jdoe:  jdoe@example.org
 
+## See Also
+
+1. [color output](color-email)

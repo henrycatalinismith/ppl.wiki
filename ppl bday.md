@@ -1,16 +1,16 @@
----
-name: bday
-summary: List, show or change birthdays
-synopsis: |
-  ppl bday
-  ppl bday <contact>
-  ppl bday <contact> <date>
-see_also:
-  - text: Date.parse
-    href: "http://ruby-doc.org/stdlib-1.9.3/libdoc/date/rdoc/Date.html#method-c-parse"
-  - text: color output
-    href: /settings/color-bday
----
+## Summary
+
+List, show or change birthdays
+
+## Synopsis:
+
+```
+ppl bday
+ppl bday <contact>
+ppl bday <contact> <date>
+```
+
+## Description
 
 With no arguments, the dates of birth of each contact in the address book are
 listed.
@@ -25,11 +25,17 @@ function.
 
 ## Examples
 
-    $ ppl bday jdoe 1970-01-01
-    $ ppl bday adam 1975-06-01
-    $ ppl bday jdoe
-    1970-01-01
-    $ ppl bday
-    adam:  1975-06-01
-    jdoe:  1970-01-01
+```
+$ ppl bday jdoe 1970-01-01
+$ ppl bday adam 1975-06-01
+$ ppl bday jdoe
+1970-01-01
+$ ppl bday
+adam:  1975-06-01
+jdoe:  1970-01-01
+```
 
+## See Also
+
+1. [Date.parse](http://ruby-doc.org/stdlib-1.9.3/libdoc/date/rdoc/Date.html#method-c-parse)
+2. [color output](color-bday)

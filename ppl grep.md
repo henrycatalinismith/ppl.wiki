@@ -1,11 +1,14 @@
----
-name: grep
-summary: Search the address book
-synopsis: ppl grep <options> <search>
-see_also:
-  - text: git grep
-    href: http://git-scm.com/docs/git-grep
----
+## Summary
+
+Search the address book
+
+## Synopsis
+
+```
+ppl grep <options> <search>
+```
+
+## Description
 
 This command is an alias of `git grep`. The `<options>` and the `<search>`
 string given are passed straight on through to `git grep`.
@@ -18,3 +21,6 @@ git configuration, not the contents of your `~/.pplconfig`.
     $ ppl grep smith
     john.vcf:EMAIL:john.smith@example.org
 
+## See Also
+
+1. [git grep](http://git-scm.com/docs/git-grep)
