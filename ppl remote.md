@@ -14,7 +14,7 @@ ppl remote rm <name>
 
 This command is an alias of `git remote`. It is intended to make it more
 convenient to use git to synchronise your address book. See the documentation
-for [git pull](/commands/pull) for more details.
+for [git push](http://git-scm.com/docs/git-push) for more details.
 
 Note that this command literally executes the git command `remote` in the
 address book directory. If you don't have the git CLI tool installed, this
